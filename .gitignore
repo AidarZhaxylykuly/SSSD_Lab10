@@ -1,0 +1,8 @@
+/venv
+.env
+.DS_Store
+secrets.json
+vault_1.15.0_darwin_amd64.zip
+vault
+config.json
+config.example.json

@@ -1,0 +1,3 @@
+creation_rules:
+  - path_regex: .*\.enc\.json$
+    pgp: "B2BA31C2271E7B25906C610F7293252C126AB597"
